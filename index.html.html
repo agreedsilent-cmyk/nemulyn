@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nemulynexus Demo Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="logo">Nemulyn<span class="accent">exus</span></div>
+  <div class="demo-badge">DEMO STORE</div>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <h1>Premium Game Accounts — Instantly Delivered.</h1>
+      <p class="tag">Verified Rocket League accounts curated for competitive play. Demo listing below.</p>
+      <div class="cta-row">
+        <button class="btn" onclick="document.getElementById('buyBtn').click()">Shop Demo</button>
+        <button class="btn ghost" onclick="scrollToProduct()">Learn More</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="images/rocket-league-bg.jpg" alt="Rocket League Hero Image">
+    </div>
+  </div>
+</section>
+
+<!-- Product Section -->
+<main class="card-wrap">
+  <!-- GC Account -->
+  <div id="gc-product" class="product-card">
+    <div class="product-media">Grand Champion</div>
+    <div class="product-details">
+      <h2>Grand Champion Account</h2>
+      <p>Level: 75+<br>2v2 Rank: Grand Champion 3<br>1v1 Rank: Grand Champion 2<br>Season 20 Rewards: Grand Champion rewards unlocked<br>Extras: Fresh account with room to progress in new seasons</p>
+      <p>This account is perfect for competitive players looking to jump straight into high-level gameplay. Fully verified and ready to play — climb the ranks, complete challenges, and enjoy exclusive cosmetics from previous seasons.</p>
+      <div class="price">$11.99</div>
+      <button class="btn" id="buyBtn" onclick="openModal()">Buy Demo</button>
+    </div>
+  </div>
+
+  <!-- SSL Account -->
+  <div id="ssl-product" class="product-card">
+    <div class="product-media">Supersonic Legend</div>
+    <div class="product-details">
+      <h2>Supersonic Legend Account</h2>
+      <p>Level: 85+<br>2v2 Rank: Supersonic Legend<br>1v1 Rank: Supersonic Legend<br>Seasonal Rewards: Multiple legacy Grand Champion & Supersonic Legend rewards included<br>Extras: Fresh transfer-ready account with high-level progression and room to grow</p>
+      <p>This account is perfect for elite competitive players who want instant access to the highest ranks. Fully verified and ready to play — dominate 1v1, 2v2, and 3v3 matches, test advanced strategies, and enjoy exclusive legacy rewards from past seasons.</p>
+      <div class="price">$89.99</div>
+      <button class="btn" onclick="openModal()">Buy Demo</button>
+    </div>
+  </div>
+</main>
+
+<!-- About Page Section -->
+<section class="about">
+  <h1>About Nemulynexus</h1>
+  <p>At Nemulynexus, we’re gamers first. We provide verified, high-quality Rocket League accounts and digital codes that let players jump straight into competitive gameplay. Every account is carefully tested and hand-verified to ensure reliability and instant delivery.</p>
+  <p>Founded by Neminy, our vision is to create a hub where players can access accounts and digital codes that are secure, competitive-ready, and fun. We focus on quality over quantity, making sure every account meets our high standards.</p>
+  <p>Demo Site Notice: This website is a demo for design, layout, and testing purposes only. No real accounts or codes are sold here.</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 Nemulynexus. All rights reserved.</p>
+    <p>Email: demo@nemulynexus.test</p>
+    <p>Demo site — no real accounts sold.</p>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div id="backdrop" class="modal-backdrop">
+  <div class="modal">
+    <span class="close-x" onclick="closeModal()">✕</span>
+    <h3>Demo Checkout</h3>
+    <p>This is a simulated purchase flow for testing. No real payment will be processed.</p>
+    <div class="field">
+      <label>Email</label>
+      <input type="email" value="demo@buyer.test">
+    </div>
+    <button class="btn" onclick="completeDemoPurchase()">Complete Demo Purchase</button>
+    <div id="successBox" class="success" style="display:none">
+      <p>Demo purchase successful! Your demo code: <span id="demoCode">ACCOUNT-DEMO-0001</span></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
